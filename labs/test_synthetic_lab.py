@@ -1,6 +1,7 @@
 """New synthetic lab: validate quantity and make repeated requests idempotent."""
 import unittest
 
+
 class Ledger:
     def __init__(self):
         self.orders = {}
